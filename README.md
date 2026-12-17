@@ -2,7 +2,7 @@
 
 # Video Toaster Reborn
 
-> **Work in progress.** Features are incomplete, behaviour may change, and some parts are missing entirely.
+> **This project has been retired for now.** Features are incomplete, and some parts are missing entirely.
 
 A recreation of the NewTek Video Toaster 4000 (software from the v4.3 CD) for modern Windows, written in C++20 and Qt 6. It starts with the **Switcher**: the original's panel, buses, effects library and keyer, rebuilt from reverse engineering of `switcher.main` and the original data files, so the original croutons (effects, framestores, CG pages) play as they did.
 
